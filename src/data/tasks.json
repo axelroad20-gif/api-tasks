@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Aprender Express - Actualizado",
+    "description": "Rutas, middlewares y controladores",
+    "done": true,
+    "priority": "baja"
+  },
+  {
+    "id": 2,
+    "title": "Hacer tarea API REST",
+    "description": "Implementar CRUD completo",
+    "done": false,
+    "priority": "alta"
+  }
+]
